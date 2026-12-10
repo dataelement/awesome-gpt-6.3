@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Made with GPT-6.3</h1>
+<h1>Awesome GPT-6.3</h1>
 
 <h3>用 GPT-6.3 做出来、能直接打开或观看的作品，每个都附预览和作者署名。</h3>
 

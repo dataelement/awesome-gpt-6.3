@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Made with GPT-6.3</h1>
+<h1>Awesome GPT-6.3</h1>
 
 <h3>Things built with GPT-6.3 that you can open or watch, each with a preview and creator credit.</h3>
 
