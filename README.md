@@ -1,19 +1,19 @@
 <div align="center">
 
-<h1>Awesome GPT-6.3</h1>
+<h1>Awesome GPT-6.3 Astra</h1>
 
-<h3>Things built with GPT-6.3 that you can open or watch, each with a preview and creator credit.</h3>
+<h3>Things built with GPT-6.3 Astra that you can open or watch, each with a preview and creator credit.</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Works](https://img.shields.io/badge/Works-93-6b4eff)
-![updated](https://img.shields.io/badge/updated-2026--12--10-2ea44f)
+![updated](https://img.shields.io/badge/updated-2026--12--12-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
 
 </div>
 
-> ⚠️ GPT-6.3 has not been officially released. Some users report being routed to it, and every entry here is the creator's own claim. We check that the links open, but cannot verify which model is behind them.
+> GPT-6.3 Astra was released on 2026-12-11.
 
 93 works, sorted by likes within each section. Collected from X and checked by hand; updated as new ones show up.
 

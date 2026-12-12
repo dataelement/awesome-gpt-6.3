@@ -1,19 +1,19 @@
 <div align="center">
 
-<h1>Awesome GPT-6.3</h1>
+<h1>Awesome GPT-6.3 Astra</h1>
 
-<h3>用 GPT-6.3 做出来、能直接打开或观看的作品，每个都附预览和作者署名。</h3>
+<h3>用 GPT-6.3 Astra 做出来、能直接打开或观看的作品，每个都附预览和作者署名。</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![作品](https://img.shields.io/badge/%E4%BD%9C%E5%93%81-93-6b4eff)
-![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--10-2ea44f)
+![更新](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-2026--12--12-2ea44f)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文**
 
 </div>
 
-> ⚠️ GPT-6.3 还没有正式发布，有部分用户说自己被灰度路由到了它。这里每一条都是作者自己说用它做的；我们只核实链接能打开，没法核实背后到底是哪个模型。
+> GPT-6.3 Astra 于 2026-12-11 发布。
 
 共收录 93 个作品，每个分类内按点赞排序。素材来自 X，逐条人工核实，有新作品就更新。
 
